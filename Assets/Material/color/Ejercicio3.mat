@@ -25,8 +25,8 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _Intensity: 1
-    - _Power: 4.19
+    - _Intensity: 0.972
+    - _Power: 6.12
     m_Colors:
     - _BaseColor: {r: 0.3679244, g: 1, b: 0.9614774, a: 1}
     - _BaseColorA: {r: 1, g: 1, b: 1, a: 1}
